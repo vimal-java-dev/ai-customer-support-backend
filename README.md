@@ -1,7 +1,7 @@
 # AI-powered customer support backend
 ## Built with Spring Boot, PostgreSQL, Docker, and Ollama, eventually using OpenAI or Claude.
 
-## Agile Development Process
+## 1. Agile Development Process
 
 This project is being developed using an Agile-inspired iterative approach.
 
@@ -24,6 +24,7 @@ This project is being developed using an Agile-inspired iterative approach.
 
 ### Repository Strategy
 
+```
 Owner Repository
     │
     ├── main (Production-ready source of truth)
@@ -36,6 +37,7 @@ Contributor Repository
             │
             ▼
 Owner Repository main
+```
 
 - The owner repository hosts the official codebase.
 - Development occurs in contributor repositories.
